@@ -10,6 +10,7 @@ I build **VERIS**, a permissioned blockchain protocol for verifiable elections: 
 
 ### Contributions
 
+- **[erigontech/erigon#27746](https://github.com/erigontech/erigon/pull/27746)**: found that Erigon, Nethermind and Besu were still on a stale EIP-8483 predeploy address and would reject every block at the Hegota devnet launch; fixed it in Erigon, merged before launch.
 - **[ethereum/py_ecc#162](https://github.com/ethereum/py_ecc/pull/162)**: fixed a stack overflow on Windows and wrong results for negative exponents in finite-field arithmetic.
 - **[ethereum/execution-specs#3776](https://github.com/ethereum/execution-specs/pull/3776)**: unit tests for the new fork tool's codemods, which also caught a bug in constant rewriting.
 - **[ethereum/execution-specs#3869](https://github.com/ethereum/execution-specs/pull/3869)**: failing tests with `--traces` now print the EVM trace as a compact table instead of one JSON object per step.
